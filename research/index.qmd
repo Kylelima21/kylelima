@@ -1,0 +1,11 @@
+---
+title: "Research"
+---
+
+My work sits at the intersection of three themes. Each page below summarizes the questions I work on and links to related publications.
+
+- [**Biodiversity Monitoring**](biodiversity-monitoring.qmd): tracking long-term change in bird communities and building monitoring and early-detection tools with citizen science.
+- [**Wildlife Ecology**](wildlife-ecology.qmd): how survey methods, land use, and habitat shape what we detect and how animals function in ecosystems.
+- [**Forest Ecology**](forest-ecology.qmd): restoration, invasive plants, and forest responses to climate change in Acadia National Park.
+
+The ideas here are shared work with colleagues and collaborators; see the [publications](../publications.qmd) page for authorship.
