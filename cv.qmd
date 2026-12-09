@@ -1,0 +1,151 @@
+---
+title: "Curriculum Vitae"
+---
+
+::: cv-download
+[Download PDF](files/Lima_CV.pdf){.btn .btn-primary} [Download Word (.docx)](files/Lima_CV.docx){.btn .btn-outline-secondary}
+:::
+
+**Kyle A. Lima** · Old Town, Maine, USA · [klima@schoodicinstitute.org](mailto:klima@schoodicinstitute.org) · ORCID: [0000-0002-0633-0719](https://orcid.org/0000-0002-0633-0719)
+
+## Professional Appointments
+
+*Forest and Wildlife Ecologist* (2022 – Present)\
+Schoodic Institute at Acadia National Park, Winter Harbor, Maine, USA
+
+- Lead research related to forests and wildlife in and beyond Acadia National Park
+- Supervise research assistants, fellows, technicians, and interns
+- Work collaboratively as part of an 8-person science team
+- Work with participatory scientists in many capacities to assist with research and monitoring
+
+*Adjunct Instructor* (2024)\
+Department of Wildlife, Fisheries, and Conservation Biology, University of Maine, Orono, Maine, USA
+
+- Adjunct instructor for Wildlife Populations and Dynamics Lab
+- Led lab periods, with intro lectures for each lab
+- Worked with a TA who assisted with grading and answering questions during lab periods
+
+## Education
+
+**B.S. Wildlife Ecology with a concentration in Conservation Science**, University of Maine (2019)\
+Honors Thesis: *Influence of Environmental Conditions and Call Playback on Detection of Eastern Forest Owls During Standardized Surveys*\
+Advisor: Dr. Erik Blomberg
+
+**International Research Experience for Students (IRES)**, University of Florida & University of Eswatini (2018)\
+Research Project: *How are the ecosystem services performed by scavengers impacted by changing land-use in a savanna agroecosystem?*\
+Advisors: Dr. Robert McCleery and Dr. Nicola Stevens
+
+## Publications
+
+See the [Publications](publications.qmd) page for the full list of peer-reviewed papers, in-progress work, and reports.
+
+## Field Research Experience
+
+*Marsh Bird Survey, Point Count, and Acoustic Recording Unit Technician* (2020, 2021)\
+Maine Bird Atlas, Maine Department of Inland Fisheries and Wildlife, Maine, USA
+
+- Conducted marsh bird surveys and breeding evidence surveys throughout the state
+- Conducted hundreds of point counts across difficult to access sections of northwestern Maine
+- Analyzed and reviewed acoustic recording unit data
+- Managed a large section of the state as a Regional Coordinator to engage/manage volunteers
+
+*Songbird Bander* (2020)\
+Intermountain Bird Observatory, Boise State University, Idaho, USA
+
+- One of six songbird banders running the station daily from July – October
+- Banded ~2000 and extracted ~3000 birds
+- Ran MAPS protocol banding days
+- Assisted with hawkwatch data collection, diurnal raptor banding, and owl banding
+
+*Bicknell's Thrush Research Technician* (2019)\
+University of Maine, Maine, USA
+
+- Working with a MS student researching Bicknell's Thrush in western Maine
+- Target netting, banding, and putting transmitters on thrushes to track home ranges
+- Vegetation surveys to understand habitat preferences
+
+*International Research Experience for Students Researcher* (2018)\
+University of Florida, Florida, USA & University of Eswatini, Eswatini
+
+- Designed and led a research project looking at how scavenging is impacted by land-use in Eswatini
+- Worked as part of an international team (US, Eswatini, South Africa, and Botswana)
+- Collaborated on a variety of other research projects including birds, mammals, termites, and ticks
+
+*Biodiversity Research Technician* (2017)\
+Schoodic Institute at Acadia National Park, Maine, USA
+
+- Conducted breeding bird surveys and insect surveys across Acadia National Park
+- Ran SeaScribe surveys for marine birds and mammals on Bar Harbor Whale Watch trips
+
+*Spruce Grouse Field Technician* (2016)\
+University of Maine, Maine, USA
+
+- Banded, collared, and tracked Spruce Grouse through working forests of northwestern Maine
+- Long field stints of 14–21 days with long work hours
+
+## Awards, Grants, and Scholarships
+
+**Awards**
+
+- Robert I. Ashman Award (2019)
+
+**Awarded Grants**
+
+- *A citizen science early-detection system for invasive plants and forest pests.* Forest Ecosystem Monitoring Cooperative (2024).
+- *Creating accessible park weather and climate summaries for managers, partner scientists, educators, and local communities.* National Park Foundation (2023).
+- *Citizen science biodiversity in Acadia National Park and Katahdin Woods and Waters National Monument: Informing resource management and communicating with park visitors.* National Park Foundation (2022).
+
+**Scholarships**
+
+- University of Maine Dean's Award (2015 – 2019)
+- Penobscot County Conservation Association Scholarship (2017)
+- Robert N. Golding Memorial Award (2016)
+
+## Professional Presentations
+
+- *Why I Do What I Do.* Acadia Science Symposium, Acadia National Park, Maine (2026)
+- *An Update of Bird Research at Schoodic Institute.* Downeast Audubon, Ellsworth, Maine (2026)
+- *Acadia's Spruce-fir Forest Bird Communities: Changes Over 66 Years.* Sies de Science, Acadia National Park, Maine (2026)
+- *Helping to Manage Maine Conservation Areas with Assistance from iNaturalist and eBird Users.* Maine Land Conservation Conference, Augusta, Maine (2026)
+- *Managing Maine Forests with Help from iNaturalist and eBird Users.* Forest Ecosystem Monitoring Cooperative Conference, Burlington, Vermont (2025)
+- *Participatory Science for Monitoring and Early Detection of Biodiversity* (poster). George Wright Society Park Forum, Missoula, Montana (2025)
+- *How Participants with Earthwatch Institute are Informing Management in Acadia.* Acadia National Park, Maine (2025)
+- *Building on Bioblitzes: Connecting Conservation and Management to Biodiversity Citizen Science.* Acadia Science Symposium, Acadia National Park, Maine (2024)
+- *How Data Collected by Earthwatch Participants Makes an Impact in Schoodic Science.* Acadia National Park, Maine (2024)
+- *Inspiring – and Surprising – Schoodic Science for a Changing World.* Schoodic Institute Summer Lecture Series, Acadia National Park, Maine (2024)
+- *Science From the People: How Citizen Science Can Help Inform Management.* Association for Advancing Participatory Sciences Conference, Virtual (2024)
+- *Science From the People: How Citizen Science Can Help Inform Stewardship of Maine's National Parks.* Acadia National Park, Maine (2024)
+- *An Early Detection and Monitoring System Based on Citizen Science Observations.* Forest Ecosystem Monitoring Cooperative Conference, Burlington, Vermont (2023)
+- *Citizen Science to Inform Park Managers and Engage Park Visitors* (poster). National Park Service Resilient Forest Meeting, Shepherdstown, West Virginia (2022)
+- *Environmental Conditions and Call-Broadcast Influence Detection of Owls During Standardized Surveys.* Honors Thesis Defense, University of Maine, Orono, Maine (2019)
+- *Landscape Heterogeneity and Woody Encroachment Decrease Mesocarnivore Scavenging.* Kwaluseni, Eswatini (2018)
+
+## Professional Interviews
+
+- National Parks Traveler (2024)
+- Park Science Magazine (2023)
+- National Parks Traveler (2023)
+- Maine Public (2023)
+- Maine Public (2019)
+- Habitat Magazine (2019)
+
+## Instruction
+
+- Wildlife Population Dynamics, University of Maine. Adjunct Instructor (2024)
+- Introduction to Data Analysis and Visualization in R, Schoodic Institute (2022 – Present)
+- Basics of Data Management, Schoodic Institute (2023 – Present)
+- Science Communication Workshop, Schoodic Institute. Assistant Instructor (2023)
+- Avian Ecology, University of Maine. Teaching Assistant (2019)
+- Foundations of Wildlife Management, University of Maine. Teaching Assistant (2018 – 2019)
+- Wildlife Population Dynamics, University of Maine. Teaching Assistant (2018)
+- Wildlife Field Survey, University of Maine. Teaching Assistant (2017 – 2019)
+- Introduction to Wildlife Resources, University of Maine. Teaching Assistant (2017 – 2018)
+
+## Synergistic Activities
+
+1. Built and maintain biodiversity early-detection tools for Acadia National Park and Maine Coast Heritage Trust managers and stewards
+2. Co-lead the development of a Hemlock Woolly Adelgid response plan for Acadia National Park, which required collaboration with a wide range of interest holders to co-create this plan and resulting tools that can be used across the region
+3. Science communication in and beyond Acadia, including being an assistant instructor for the Schoodic Institute Science Communication Workshop in 2023
+4. Monitoring and ground-truthing models of climate change refugia of at-risk plants with the help of citizen scientists through Earthwatch Institute
+5. Coauthored a series of web stories on Changing Winter Bird Populations in Acadia National Park (2023)
+6. Forest Ecosystem Monitoring Cooperative Annual Conference planning committee (2024)

@@ -1,0 +1,29 @@
+project:
+  type: website
+
+website:
+  title: "Kyle A. Lima"
+  navbar:
+    left:
+      - text: "Research"
+        menu:
+          - text: "All Research"
+            href: research/index.qmd
+          - text: "Biodiversity Monitoring"
+            href: research/biodiversity-monitoring.qmd
+          - text: "Wildlife Ecology"
+            href: research/wildlife-ecology.qmd
+          - text: "Forest Ecology"
+            href: research/forest-ecology.qmd
+      - text: "Publications"
+        href: publications.qmd
+      - text: "CV"
+        href: cv.qmd
+  page-footer:
+    center: "© 2026 Kyle A. Lima · [ORCID](https://orcid.org/0000-0002-0633-0719) · [Email](mailto:klima@schoodicinstitute.org)"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

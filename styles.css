@@ -1,0 +1,9 @@
+.hero h1 { font-size: 2.6rem; margin-bottom: 0.2rem; }
+.hero .tagline { color: #5a6b5d; font-size: 1.15rem; margin-bottom: 1.5rem; }
+.theme-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 1.5rem 0; }
+.theme-card { border: 1px solid #d9e0da; border-radius: 10px; padding: 1.25rem; background: #fafcfa; }
+.theme-card h3 { margin-top: 0; font-size: 1.2rem; }
+.theme-card a.explore { font-weight: 600; text-decoration: none; }
+.cv-download { margin: 1rem 0 2rem; }
+.cv-download a { margin-right: 0.5rem; }
+.pub-note { color: #5a6b5d; font-size: 0.9rem; }

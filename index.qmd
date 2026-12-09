@@ -1,0 +1,38 @@
+---
+title: ""
+page-layout: article
+---
+
+::: hero
+# Kyle A. Lima
+<p class="tagline">Forest and wildlife ecologist · Biodiversity monitoring · Schoodic Institute at Acadia National Park</p>
+:::
+
+I lead research on forests and wildlife in and beyond Acadia National Park, working with an 8-person science team and with participatory scientists who help with research and monitoring. <!-- EDIT: add 1–2 sentences in your own voice, and optionally a photo: ![](images/portrait.jpg){.img-fluid width=300} -->
+
+## Research
+
+::: theme-cards
+::: theme-card
+### Biodiversity Monitoring
+Long-term bird surveys, citizen science, and early-detection tools for park managers.
+
+[Explore →](research/biodiversity-monitoring.qmd){.explore}
+:::
+
+::: theme-card
+### Wildlife Ecology
+Detection, movement, and ecosystem roles of birds and mammals.
+
+[Explore →](research/wildlife-ecology.qmd){.explore}
+:::
+
+::: theme-card
+### Forest Ecology
+Restoration, invasive species, and how forests respond to a changing climate.
+
+[Explore →](research/forest-ecology.qmd){.explore}
+:::
+:::
+
+[Publications](publications.qmd) · [CV](cv.qmd)
