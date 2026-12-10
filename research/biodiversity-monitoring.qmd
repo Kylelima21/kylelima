@@ -2,7 +2,9 @@
 title: "Biodiversity Monitoring"
 ---
 
-<!-- EDIT: add a photo, e.g. ![Caption](../images/monitoring.jpg){.img-fluid} -->
+::: banner-wrap
+![{{< meta photos.biodiversity.banner.alt >}}]({{< meta photos.biodiversity.banner.file >}}){fig-alt="{{< meta photos.biodiversity.banner.alt >}}"}
+:::
 
 ## What I work on
 
@@ -10,6 +12,10 @@ title: "Biodiversity Monitoring"
 - Fall waterbird migration trends off the Acadia coast.
 - Participatory science: building and maintaining biodiversity early-detection tools for Acadia National Park and Maine Coast Heritage Trust managers and stewards, drawing on iNaturalist and eBird observations.
 - Comparing survey methods, such as human observers versus automated sound ID.
+
+::: inline-photo
+![{{< meta photos.biodiversity.inline.caption >}}]({{< meta photos.biodiversity.inline.file >}})
+:::
 
 ## Related publications
 

@@ -2,7 +2,9 @@
 title: "Forest Ecology"
 ---
 
-<!-- EDIT: add a photo, e.g. ![Caption](../images/forest.jpg){.img-fluid} -->
+::: banner-wrap
+![{{< meta photos.forest.banner.alt >}}]({{< meta photos.forest.banner.file >}}){fig-alt="{{< meta photos.forest.banner.alt >}}"}
+:::
 
 ## What I work on
 
@@ -10,6 +12,10 @@ title: "Forest Ecology"
 - Adaptive management of invasive plants and forest pests, including a Hemlock Woolly Adelgid response plan for Acadia developed with a wide range of partners.
 - Assisted migration of tree species in coastal Maine.
 - Monitoring and ground-truthing climate change refugia for at-risk plants with citizen scientists.
+
+::: inline-photo
+![{{< meta photos.forest.inline.caption >}}]({{< meta photos.forest.inline.file >}})
+:::
 
 ## Related publications
 

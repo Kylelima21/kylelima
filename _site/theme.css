@@ -1,0 +1,73 @@
+/* ==========================================================
+   SITE THEME: colors, fonts, and spacing in one place.
+   Edit the values after each colon, save, and run `quarto preview`.
+   Colors can be #hex codes, rgb(...), or names like "navy".
+   Sizes use rem (1rem = normal text size) or px.
+   ========================================================== */
+
+/* ---- OPTIONAL: use a Google Font ----
+   1. Uncomment the @import line below (it must stay at the very top).
+   2. Put the font's name first in --font-body and/or --font-heading.
+   Browse fonts at fonts.google.com; "Lora" (serif) and "Inter" (sans) are shown as an example. */
+/* @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@500;700&display=swap'); */
+
+:root {
+  /* ================= COLORS ================= */
+
+  /* ---- Page ---- */
+  --page-bg:        #ffffff;   /* background behind everything */
+  --text-color:     #222222;   /* normal body text */
+  --muted-text:     #5a6b5d;   /* tagline, small notes, photo captions */
+
+  /* ---- Headings and links ---- */
+  --heading-color:  #1f3d2b;   /* page titles and section headings */
+  --link-color:     #2f6f4e;   /* links in text */
+  --link-hover:     #1b4a33;   /* links when hovered */
+
+  /* ---- Top navigation bar ---- */
+  --navbar-bg:      #1f3d2b;   /* bar background */
+  --navbar-text:    #ffffff;   /* site name and menu items */
+  --navbar-hover:   #bfe3cc;   /* menu items when hovered */
+  --dropdown-bg:    #ffffff;   /* Research dropdown background */
+  --dropdown-text:  #1f3d2b;   /* Research dropdown text */
+
+  /* ---- Research cards on the home page ---- */
+  --card-bg:        #f4f8f5;   /* card fill */
+  --card-border:    #d9e0da;   /* card outline */
+  --card-title:     #1f3d2b;   /* card heading */
+
+  /* ---- Buttons (CV download) ---- */
+  --button-bg:      #2f6f4e;   /* filled button */
+  --button-text:    #ffffff;   /* text on filled button */
+  --button-outline: #2f6f4e;   /* outlined button (Word download) */
+
+  /* ---- Footer ---- */
+  --footer-bg:      #f4f8f5;   /* footer background */
+  --footer-text:    #5a6b5d;   /* footer text and links */
+
+  /* ================= FONTS ================= */
+
+  --font-body:      -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading:   -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* Serif headings example: Georgia, "Times New Roman", serif */
+
+  --base-font-size: 1.05rem;   /* body text size (1rem = browser default) */
+  --line-height:    1.65;      /* space between lines of text */
+  --title-size:     2.6rem;    /* your name at the top of the home page */
+  --tagline-size:   1.15rem;   /* line under your name */
+
+  /* ================= SPACING AND SHAPES ================= */
+
+  --section-gap:    2.25rem;   /* space above each section heading */
+  --card-gap:       1.25rem;   /* space between the three research cards */
+  --card-padding:   1.25rem;   /* space inside each card */
+  --card-radius:    10px;      /* rounded corners on cards (0 = square) */
+  --photo-radius:   8px;       /* rounded corners on photos (0 = square) */
+
+  /* ================= PHOTO SIZES ================= */
+  /* Photos are cropped to fit these, so any shape of photo works. */
+
+  --portrait-ratio:     4 / 5; /* shape of your portrait: width / height */
+  --card-photo-height:  170px; /* photo at the top of each home-page card */
+  --banner-height:      260px; /* wide photo at the top of each research page */
+}

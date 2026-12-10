@@ -2,13 +2,19 @@
 title: "Wildlife Ecology"
 ---
 
-<!-- EDIT: add a photo, e.g. ![Caption](../images/wildlife.jpg){.img-fluid} -->
+::: banner-wrap
+![{{< meta photos.wildlife.banner.alt >}}]({{< meta photos.wildlife.banner.file >}}){fig-alt="{{< meta photos.wildlife.banner.alt >}}"}
+:::
 
 ## What I work on
 
 - How environmental conditions and survey protocols affect detection of eastern forest owls.
 - How land-use change affects scavenging by mesocarnivores in a savanna agroecosystem (field research in Eswatini).
 - Field studies of Bicknell's Thrush and Spruce Grouse, plus songbird banding and marsh bird surveys across Maine and Idaho.
+
+::: inline-photo
+![{{< meta photos.wildlife.inline.caption >}}]({{< meta photos.wildlife.inline.file >}})
+:::
 
 ## Related publications
 

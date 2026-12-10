@@ -1,9 +1,100 @@
-.hero h1 { font-size: 2.6rem; margin-bottom: 0.2rem; }
-.hero .tagline { color: #5a6b5d; font-size: 1.15rem; margin-bottom: 1.5rem; }
-.theme-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 1.5rem 0; }
-.theme-card { border: 1px solid #d9e0da; border-radius: 10px; padding: 1.25rem; background: #fafcfa; }
-.theme-card h3 { margin-top: 0; font-size: 1.2rem; }
+/* Layout and component styling. Colors, fonts, and spacing come from theme.css, so edit that file instead. */
+
+html, body {
+  font-family: var(--font-body);
+  font-size: var(--base-font-size);
+  line-height: var(--line-height);
+}
+body { background-color: var(--page-bg); color: var(--text-color); }
+
+h1, h2, h3, h4, h5, h6, .title { font-family: var(--font-heading); color: var(--heading-color); }
+h2 { margin-top: var(--section-gap); }
+
+a { color: var(--link-color); }
+a:hover { color: var(--link-hover); }
+
+figcaption, .figure-caption { color: var(--muted-text); font-size: 0.9rem; }
+
+/* Navbar */
+.navbar, #quarto-header .navbar { background-color: var(--navbar-bg) !important; font-family: var(--font-body); }
+.navbar .navbar-title, .navbar .nav-link, .navbar .navbar-brand, .navbar .navbar-brand:hover {
+  color: var(--navbar-text) !important;
+}
+.navbar .nav-link:hover, .navbar .nav-link:focus { color: var(--navbar-hover) !important; }
+.navbar .navbar-toggler-icon { filter: invert(1) brightness(2); }
+.navbar .dropdown-menu { background-color: var(--dropdown-bg); }
+.navbar .dropdown-menu .dropdown-item { color: var(--dropdown-text) !important; }
+
+/* Footer */
+.nav-footer {
+  background-color: var(--footer-bg) !important;
+  color: var(--footer-text);
+  border-top: 1px solid var(--card-border);
+}
+.nav-footer a, .nav-footer .nav-footer-center { color: var(--footer-text); }
+
+/* Home page */
+.hero h1 { font-size: var(--title-size); margin-bottom: 0.2rem; }
+.hero .tagline { color: var(--muted-text); font-size: var(--tagline-size); margin-bottom: 1.5rem; }
+
+.intro { align-items: center; margin-bottom: 0.5rem; }
+
+.theme-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--card-gap);
+  margin: 1.5rem 0;
+}
+.theme-card {
+  border: 1px solid var(--card-border);
+  border-radius: var(--card-radius);
+  padding: var(--card-padding);
+  background: var(--card-bg);
+}
+.theme-card h3 { margin-top: 0; font-size: 1.2rem; color: var(--card-title); }
 .theme-card a.explore { font-weight: 600; text-decoration: none; }
+
+/* Photos. Hidden captions keep the alt text for screen readers. */
+.portrait figure, .theme-card figure, .banner-wrap figure { margin: 0 0 1rem; }
+.portrait figcaption, .theme-card figcaption, .banner-wrap figcaption { display: none; }
+
+.portrait img {
+  width: 100%;
+  aspect-ratio: var(--portrait-ratio);
+  object-fit: cover;
+  border-radius: var(--photo-radius);
+}
+.theme-card img {
+  width: 100%;
+  height: var(--card-photo-height);
+  object-fit: cover;
+  border-radius: calc(var(--photo-radius) - 2px);
+}
+.banner-wrap img {
+  width: 100%;
+  height: var(--banner-height);
+  object-fit: cover;
+  border-radius: var(--photo-radius);
+}
+.inline-photo img { border-radius: var(--photo-radius); }
+.inline-photo { margin: 1.5rem 0; }
+
+/* CV buttons */
 .cv-download { margin: 1rem 0 2rem; }
 .cv-download a { margin-right: 0.5rem; }
-.pub-note { color: #5a6b5d; font-size: 0.9rem; }
+.btn-primary {
+  background-color: var(--button-bg) !important;
+  border-color: var(--button-bg) !important;
+  color: var(--button-text) !important;
+}
+.btn-outline-secondary {
+  background-color: transparent !important;
+  border-color: var(--button-outline) !important;
+  color: var(--button-outline) !important;
+}
+.btn-outline-secondary:hover {
+  background-color: var(--button-outline) !important;
+  color: var(--button-text) !important;
+}
+
+.pub-note { color: var(--muted-text); font-size: 0.9rem; }
