@@ -69,5 +69,5 @@
 
   --portrait-ratio:     4 / 5; /* shape of your portrait: width / height */
   --card-photo-height:  170px; /* photo at the top of each home-page card */
-  --banner-height:      260px; /* wide photo at the top of each research page */
+  --banner-height:      320px; /* wide photo at the top of each research page */
 }

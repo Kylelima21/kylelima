@@ -76,8 +76,12 @@ figcaption, .figure-caption { color: var(--muted-text); font-size: 0.9rem; }
   object-fit: cover;
   border-radius: var(--photo-radius);
 }
-.inline-photo img { border-radius: var(--photo-radius); }
-.inline-photo { margin: 1.5rem 0; }
+.inline-photo img { 
+  border-radius: var(--photo-radius); 
+}
+.inline-photo {
+  margin: 1.5rem 0;
+}
 
 /* CV buttons */
 .cv-download { margin: 1rem 0 2rem; }

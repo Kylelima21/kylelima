@@ -5,10 +5,10 @@ page-layout: article
 
 ::: hero
 # Kyle A. Lima
-<p class="tagline">Forest and wildlife ecologist · Schoodic Institute at Acadia National Park </br> PhD student · University of Maine </p>
+<p class="tagline">Forest and wildlife ecologist · Schoodic Institute at Acadia National Park </br> PhD student · University of Maine</p>
 :::
 
-<!-- EDIT the intro paragraph below in your own voice. Photos are set in photos.yml. -->
+
 
 :::: {.columns .intro}
 ::: {.column width="30%" .portrait}
@@ -16,7 +16,7 @@ page-layout: article
 :::
 
 ::: {.column width="70%"}
-I lead research on forests and wildlife in and beyond Acadia National Park, working with an 8-person science team and with participatory scientists who help with research and monitoring.
+I lead research on forests and wildlife in and beyond Acadia National Park, working with a small science team and with participatory scientists who help with research and monitoring.
 :::
 ::::
 
@@ -52,4 +52,9 @@ Restoration, invasive species, and how forests respond to a changing climate.
 
 :::
 
-[Publications](publications.qmd) · [CV](cv.qmd)
+## Current Involvement
+
+I currently work in two research labs:
+
+1. [Climate Adaptation Science Program](https://cpnadeau.github.io/), led by Chris Nadeau, [Schoodic Institute at Acadia National Park](https://schoodicinstitute.org/)
+2. [Record Lab](https://sites.google.com/maine.edu/record-lab/home?authuser=0), led by Sydne Record, University of Maine

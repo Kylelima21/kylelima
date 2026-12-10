@@ -3,10 +3,11 @@ title: "Curriculum Vitae"
 ---
 
 ::: cv-download
-[Download PDF](files/Lima_CV.pdf){.btn .btn-primary} [Download Word (.docx)](files/Lima_CV.docx){.btn .btn-outline-secondary}
+[Download PDF](files/Lima_CV.pdf){.btn .btn-primary}
 :::
 
-**Kyle A. Lima** · Old Town, Maine, USA · [klima@schoodicinstitute.org](mailto:klima@schoodicinstitute.org) · ORCID: [0000-0002-0633-0719](https://orcid.org/0000-0002-0633-0719)
+**Kyle A. Lima** · [klima@schoodicinstitute.org](mailto:klima@schoodicinstitute.org) · ORCID: [0000-0002-0633-0719](https://orcid.org/0000-0002-0633-0719),</br>
+Forest and Wildlife Ecologist with Schoodic Institute at Acadia National Park
 
 ## Professional Appointments
 
@@ -15,7 +16,7 @@ Schoodic Institute at Acadia National Park, Winter Harbor, Maine, USA
 
 - Lead research related to forests and wildlife in and beyond Acadia National Park
 - Supervise research assistants, fellows, technicians, and interns
-- Work collaboratively as part of an 8-person science team
+- Work collaboratively as part of a small science team
 - Work with participatory scientists in many capacities to assist with research and monitoring
 
 *Adjunct Instructor* (2024)\
@@ -27,7 +28,11 @@ Department of Wildlife, Fisheries, and Conservation Biology, University of Maine
 
 ## Education
 
-**B.S. Wildlife Ecology with a concentration in Conservation Science**, University of Maine (2019)\
+**Ph.D., Macroecology**, University of Maine. Expected graduation 2030\
+Dissertation: *Advancing macroecological biodiversity monitoring with management applications*\
+Advisor: Dr. Sydne Record 
+
+**B.S., Wildlife Ecology, concentration in conservation science**, University of Maine (2019)\
 Honors Thesis: *Influence of Environmental Conditions and Call Playback on Detection of Eastern Forest Owls During Standardized Surveys*\
 Advisor: Dr. Erik Blomberg
 
@@ -37,7 +42,7 @@ Advisors: Dr. Robert McCleery and Dr. Nicola Stevens
 
 ## Publications
 
-See the [Publications](publications.qmd) page for the full list of peer-reviewed papers, in-progress work, and reports.
+See the [Publications](publications.qmd) page for the full list of peer-reviewed papers, in-progress work, and reports and articles.
 
 ## Field Research Experience
 
