@@ -7,12 +7,12 @@ metadata-files:
 website:
   title: "Kyle A. Lima"
   navbar:
-    left:
+    right:
       - text: "About"
         href: index.qmd
       - text: "Research"
         menu:
-          - text: "All Research"
+          - text: "Research Overview"
             href: research/index.qmd
           - text: "Biodiversity Monitoring"
             href: research/biodiversity-monitoring.qmd
@@ -25,7 +25,7 @@ website:
       - text: "CV"
         href: cv.qmd
   page-footer:
-    center: "© 2026 Kyle A. Lima · [ORCID](https://orcid.org/0000-0002-0633-0719) · [Email](mailto:klima@schoodicinstitute.org)"
+    center: "© 2026 Kyle A. Lima · [ORCID](https://orcid.org/0000-0002-0633-0719) · [Google Scholar](https://scholar.google.com/citations?user=REPLACE_WITH_YOUR_ID) · klima@schoodicinstitute.org"
 
 format:
   html:
@@ -35,4 +35,4 @@ format:
       - styles.css
     toc: false
     grid:
-      body-width: 900px   # width of the main text column; raise for wider pages
+      body-width: 1100px   # width of the main text column; raise for wider pages (keep --content-width in theme.css the same)

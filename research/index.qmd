@@ -1,6 +1,12 @@
 ---
-title: "Research"
+title: "Research Overview"
 ---
+
+::: banner-wrap
+![{{< meta photos.overview.banner.alt >}}]({{< meta photos.overview.banner.file >}}){fig-alt="{{< meta photos.overview.banner.alt >}}"}
+
+<div class="banner-text"><p class="kicker">Research</p><h1>Research Overview</h1></div>
+:::
 
 My work sits at the intersection of three themes. Each page below summarizes the questions I work on and links to related publications.
 

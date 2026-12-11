@@ -4,18 +4,20 @@ title: "Forest Ecology"
 
 ::: banner-wrap
 ![{{< meta photos.forest.banner.alt >}}]({{< meta photos.forest.banner.file >}}){fig-alt="{{< meta photos.forest.banner.alt >}}"}
+
+<div class="banner-text"><p class="kicker">Research</p><h1>Forest Ecology</h1></div>
 :::
 
 ## What I work on
+
+::: inline-photo
+![{{< meta photos.forest.inline.caption >}}]({{< meta photos.forest.inline.file >}})
+:::
 
 - Vegetation restoration on a sub-alpine mountain summit in Acadia National Park, including the role of soil.
 - Adaptive management of invasive plants and forest pests, including a Hemlock Woolly Adelgid response plan for Acadia developed with a wide range of partners.
 - Assisted migration of tree species in coastal Maine.
 - Monitoring and ground-truthing climate change refugia for at-risk plants with citizen scientists.
-
-::: inline-photo
-![{{< meta photos.forest.inline.caption >}}]({{< meta photos.forest.inline.file >}})
-:::
 
 ## Related publications
 

@@ -9,47 +9,57 @@
    1. Uncomment the @import line below (it must stay at the very top).
    2. Put the font's name first in --font-body and/or --font-heading.
    Browse fonts at fonts.google.com; "Lora" (serif) and "Inter" (sans) are shown as an example. */
-/* @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@500;700&display=swap'); */
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap');
 
 :root {
   /* ================= COLORS ================= */
 
   /* ---- Page ---- */
-  --page-bg:        #ffffff;   /* background behind everything */
-  --text-color:     #222222;   /* normal body text */
-  --muted-text:     #5a6b5d;   /* tagline, small notes, photo captions */
+  --page-bg:        #f7f2e9;   /* background behind everything */
+  --text-color:     #2e2a24;   /* normal body text */
+  --muted-text:     #7a6e5f;   /* tagline, small notes, photo captions */
 
   /* ---- Headings and links ---- */
-  --heading-color:  #1f3d2b;   /* page titles and section headings */
-  --link-color:     #2f6f4e;   /* links in text */
-  --link-hover:     #1b4a33;   /* links when hovered */
+  --heading-color:  #3a2e22;   /* page titles and section headings */
+  --link-color:     #9b5a32;   /* links in text */
+  --link-hover:     #6f3a1c;   /* links when hovered */
 
   /* ---- Top navigation bar ---- */
-  --navbar-bg:      #1f3d2b;   /* bar background */
-  --navbar-text:    #ffffff;   /* site name and menu items */
-  --navbar-hover:   #bfe3cc;   /* menu items when hovered */
-  --dropdown-bg:    #ffffff;   /* Research dropdown background */
-  --dropdown-text:  #1f3d2b;   /* Research dropdown text */
+  --navbar-bg:      #232120;   /* bar background */
+  --navbar-text:    #f7f2e9;   /* site name and menu items */
+  --navbar-hover:   #e2b98a;   /* menu items when hovered */
+  --dropdown-bg:    #f7f2e9;   /* Research dropdown background */
+  --dropdown-text:  #3a2e22;   /* Research dropdown text */
+  --dropdown-hover-bg:  #ebe3d3;   /* Research dropdown item under the mouse */
+  --dropdown-active-bg: #9b5a32;   /* Research dropdown item while clicked / current page */
 
   /* ---- Research cards on the home page ---- */
-  --card-bg:        #f4f8f5;   /* card fill */
-  --card-border:    #d9e0da;   /* card outline */
-  --card-title:     #1f3d2b;   /* card heading */
+  --card-bg:        #ebe3d3;   /* card fill (shows only while a photo loads) */
+  --card-border:    #d8ccb6;   /* card outline */
+  --card-title:     #fffaf0;   /* card heading (sits on the photo) */
 
   /* ---- Buttons (CV download) ---- */
-  --button-bg:      #2f6f4e;   /* filled button */
-  --button-text:    #ffffff;   /* text on filled button */
-  --button-outline: #2f6f4e;   /* outlined button (Word download) */
+  --button-bg:      #8a4f2b;   /* filled button */
+  --button-text:    #fffaf0;   /* text on filled button */
+  --button-outline: #8a4f2b;   /* outlined button (Word download) */
+
+  /* ---- Lab cards on the home page (Current Involvement) ---- */
+  --lab-card-1:       #5c6642;   /* first lab card (moss) */
+  --lab-card-1-hover: #4a5334;   /* ...when hovered */
+  --lab-card-2:       #7a4a2e;   /* second lab card (clay) */
+  --lab-card-2-hover: #653c24;   /* ...when hovered */
 
   /* ---- Footer ---- */
-  --footer-bg:      #f4f8f5;   /* footer background */
-  --footer-text:    #5a6b5d;   /* footer text and links */
+  --footer-bg:      #ebe3d3;   /* footer background */
+  --footer-text:    #7a6e5f;   /* footer text and links */
 
   /* ================= FONTS ================= */
 
   --font-body:      -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-heading:   -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading:   "Lora", Georgia, "Times New Roman", serif;
   /* Serif headings example: Georgia, "Times New Roman", serif */
+
+  --navbar-font:    var(--font-heading); /* font for the whole top bar (site name, menu, dropdown) */
 
   --base-font-size: 1.05rem;   /* body text size (1rem = browser default) */
   --line-height:    1.65;      /* space between lines of text */
@@ -58,16 +68,20 @@
 
   /* ================= SPACING AND SHAPES ================= */
 
-  --section-gap:    2.25rem;   /* space above each section heading */
-  --card-gap:       1.25rem;   /* space between the three research cards */
-  --card-padding:   1.25rem;   /* space inside each card */
-  --card-radius:    10px;      /* rounded corners on cards (0 = square) */
-  --photo-radius:   8px;       /* rounded corners on photos (0 = square) */
+  --section-gap:    3rem;   /* space above each section heading */
+  --card-gap:       0.35rem;   /* space between the three research cards */
+  --card-padding:   1.5rem;   /* space inside each card */
+  --card-radius:    0;      /* rounded corners on cards (0 = square) */
+  --photo-radius:   0;       /* rounded corners on photos (0 = square) */
 
   /* ================= PHOTO SIZES ================= */
   /* Photos are cropped to fit these, so any shape of photo works. */
 
+  --content-width:      1100px; /* must match body-width in _quarto.yml; used to line up banner titles with the text */
+  --portrait-width:     17rem; /* width of your portrait on the home page */
+  --portrait-accent:    #c9a77c; /* offset color block behind the portrait */
+  --navbar-padding:     1.1rem; /* space above and below the menu; raise for a thicker top bar */
   --portrait-ratio:     4 / 5; /* shape of your portrait: width / height */
-  --card-photo-height:  170px; /* photo at the top of each home-page card */
-  --banner-height:      320px; /* wide photo at the top of each research page */
+  --card-photo-height:  19rem; /* height of each of the two small home-page tiles (the large tile is twice this) */
+  --banner-height:      60vh; /* full-width photo at the top of each research page (vh = % of screen height) */
 }

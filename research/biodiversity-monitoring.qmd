@@ -4,18 +4,20 @@ title: "Biodiversity Monitoring"
 
 ::: banner-wrap
 ![{{< meta photos.biodiversity.banner.alt >}}]({{< meta photos.biodiversity.banner.file >}}){fig-alt="{{< meta photos.biodiversity.banner.alt >}}"}
+
+<div class="banner-text"><p class="kicker">Research</p><h1>Biodiversity Monitoring</h1></div>
 :::
 
 ## What I work on
+
+::: inline-photo
+![{{< meta photos.biodiversity.inline.caption >}}]({{< meta photos.biodiversity.inline.file >}})
+:::
 
 - Long-term change in bird communities in Acadia National Park, including 51 years of winter bird data and 66 years of breeding bird data.
 - Fall waterbird migration trends off the Acadia coast.
 - Participatory science: building and maintaining biodiversity early-detection tools for Acadia National Park and Maine Coast Heritage Trust managers and stewards, drawing on iNaturalist and eBird observations.
 - Comparing survey methods, such as human observers versus automated sound ID.
-
-::: inline-photo
-![{{< meta photos.biodiversity.inline.caption >}}]({{< meta photos.biodiversity.inline.file >}})
-:::
 
 ## Related publications
 
