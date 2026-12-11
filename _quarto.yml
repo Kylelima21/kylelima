@@ -6,6 +6,7 @@ metadata-files:
 
 website:
   title: "Kyle A. Lima"
+  site-url: "https://kylelima21.github.io/kylelima/"
   navbar:
     right:
       - text: "About"
